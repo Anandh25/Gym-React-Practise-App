@@ -1,0 +1,102 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background-image: url("../assets/gym-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8));
+}
+
+.hero-overlay {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+  animation: fadeIn 2s ease-in;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  letter-spacing: 3px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 25px rgb(208, 146, 29);
+  animation: floatText 8s ease-in-out infinite;
+}
+
+.hero-title span {
+  color: rgb(208, 146, 29);
+}
+
+.hero-subtitle {
+  margin-top: 0 auto 40px;
+  font-size: 1.2rem;
+  max-width: 700;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 14px 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: rgb(208, 146, 29);
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  margin: 45px 50px;
+  border: none;
+  box-shadow: 0 0 15px #d0921d;
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: scale(1.08);
+
+  box-shadow: 0 0 15px #d0921d;
+}
+
+@keyframes floatText {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(50px0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
